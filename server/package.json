@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "main": "./src/app.js",
   "scripts": {
-    "dev": "nodemon --exec tsx src/app.ts",
+    "dev": "node init && nodemon --exec tsx src/app.ts",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "build": "tsc",
-    "start": "node dist/app.js",
+    "build": "node init && tsc",
+    "start": "node init && node dist/app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
